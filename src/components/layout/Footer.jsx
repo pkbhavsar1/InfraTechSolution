@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { Facebook, Twitter, Linkedin, Instagram, Mail, Phone, MapPin, Globe } from 'lucide-react';
 
 const Footer = () => {
@@ -10,7 +10,7 @@ const Footer = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
                     {/* Company Info */}
                     <div className="space-y-4">
-                        <Link to="/" className="flex items-center space-x-2 mb-4">
+                        <Link href="/" className="flex items-center space-x-2 mb-4">
                             <Globe className="h-8 w-8 text-blue-500" />
                             <span className="text-2xl font-bold text-white">Infra Tech</span>
                         </Link>
@@ -30,12 +30,12 @@ const Footer = () => {
                     <div>
                         <h3 className="text-white font-semibold text-lg mb-6">Our Services</h3>
                         <ul className="space-y-3 text-sm">
-                            <li><Link to="/services#enterprise" className="hover:text-blue-400 transition-colors">Enterprise Solutions</Link></li>
-                            <li><Link to="/services#manufacturing" className="hover:text-blue-400 transition-colors">Manufacturing & IoT</Link></li>
-                            <li><Link to="/services#retail" className="hover:text-blue-400 transition-colors">Retail & E-Commerce</Link></li>
-                            <li><Link to="/services#finance" className="hover:text-blue-400 transition-colors">BFSI & Fintech</Link></li>
-                            <li><Link to="/services#cloud" className="hover:text-blue-400 transition-colors">Cloud Computing</Link></li>
-                            <li><Link to="/services#cybersecurity" className="hover:text-blue-400 transition-colors">Cybersecurity</Link></li>
+                            <li><Link href="/services#enterprise" className="hover:text-blue-400 transition-colors">Enterprise Solutions</Link></li>
+                            <li><Link href="/services#manufacturing" className="hover:text-blue-400 transition-colors">Manufacturing & IoT</Link></li>
+                            <li><Link href="/services#retail" className="hover:text-blue-400 transition-colors">Retail & E-Commerce</Link></li>
+                            <li><Link href="/services#finance" className="hover:text-blue-400 transition-colors">BFSI & Fintech</Link></li>
+                            <li><Link href="/services#cloud" className="hover:text-blue-400 transition-colors">Cloud Computing</Link></li>
+                            <li><Link href="/services#cybersecurity" className="hover:text-blue-400 transition-colors">Cybersecurity</Link></li>
                         </ul>
                     </div>
 
@@ -43,12 +43,12 @@ const Footer = () => {
                     <div>
                         <h3 className="text-white font-semibold text-lg mb-6">Quick Links</h3>
                         <ul className="space-y-3 text-sm">
-                            <li><Link to="/about" className="hover:text-blue-400 transition-colors">About Us</Link></li>
-                            <li><Link to="/mission" className="hover:text-blue-400 transition-colors">Mission & Vision</Link></li>
-                            <li><Link to="/global-clients" className="hover:text-blue-400 transition-colors">Global Clients</Link></li>
-                            <li><Link to="/careers" className="hover:text-blue-400 transition-colors">Careers</Link></li>
-                            <li><Link to="/privacy" className="hover:text-blue-400 transition-colors">Privacy Policy</Link></li>
-                            <li><Link to="/terms" className="hover:text-blue-400 transition-colors">Terms of Service</Link></li>
+                            <li><Link href="/about" className="hover:text-blue-400 transition-colors">About Us</Link></li>
+                            <li><Link href="/mission" className="hover:text-blue-400 transition-colors">Mission & Vision</Link></li>
+                            <li><Link href="/global-clients" className="hover:text-blue-400 transition-colors">Global Clients</Link></li>
+                            <li><Link href="/careers" className="hover:text-blue-400 transition-colors">Careers</Link></li>
+                            <li><Link href="/privacy" className="hover:text-blue-400 transition-colors">Privacy Policy</Link></li>
+                            <li><Link href="/terms" className="hover:text-blue-400 transition-colors">Terms of Service</Link></li>
                         </ul>
                     </div>
 

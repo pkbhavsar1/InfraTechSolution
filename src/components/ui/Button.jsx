@@ -1,5 +1,7 @@
-import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
+"use client";
+
+import Link from 'next/link';
+// import { motion } from 'framer-motion';
 
 const Button = ({ children, to, onClick, variant = 'primary', className = '', ...props }) => {
     const baseStyles = "inline-flex items-center justify-center px-6 py-3 rounded-full font-medium transition-all duration-300 transform active:scale-95 shadow-lg";
@@ -11,8 +13,9 @@ const Button = ({ children, to, onClick, variant = 'primary', className = '', ..
         ghost: "bg-transparent text-slate-600 hover:text-blue-600 hover:bg-blue-50 dark:text-slate-300 dark:hover:text-blue-400 dark:hover:bg-slate-800 shadow-none",
     };
 
-    const Component = to ? Link : motion.button;
-    const linkProps = to ? { to } : { onClick, whileTap: { scale: 0.95 } };
+    const Component = to ? Link : 'button';
+    // Next.js Link uses href, not to
+    const linkProps = to ? { href: to } : { onClick };
 
     return (
         <Component

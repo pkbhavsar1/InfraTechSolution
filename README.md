@@ -1,4 +1,26 @@
-# React + Vite
+# Infra Tech Solution Website
+
+This project has been migrated to **Next.js**.
+
+## Next.js Migration
+
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/create-next-app).
+
+## Getting Started
+
+First, run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
